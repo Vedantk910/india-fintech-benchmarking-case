@@ -2,6 +2,14 @@
 
 [![CI](https://github.com/Vedantk910/india-fintech-benchmarking-case/actions/workflows/tests.yml/badge.svg)](https://github.com/Vedantk910/india-fintech-benchmarking-case/actions/workflows/tests.yml)
 
+<p align="center">
+  <a href="https://github.com/Vedantk910/india-fintech-benchmarking-case/blob/main/deliverables/BCN_Strategy_Case_Deck.pdf"><img src="https://img.shields.io/static/v1?label=artifact&message=10-slide%2016%3A9%20deck%20%7C%20PDF&color=c98a4b&labelColor=1a1610&style=flat-square" alt="Case deck" /></a>
+  <a href="https://github.com/Vedantk910/india-fintech-benchmarking-case/blob/main/deliverables/India_FinTech_Benchmarking_And_Market_Sizing.xlsx"><img src="https://img.shields.io/static/v1?label=model&message=222-formula%20%C2%B7%204-tab%20Excel&color=217346&labelColor=1a1610&style=flat-square&logo=excel&logoColor=white" alt="Excel model" /></a>
+  <img src="https://img.shields.io/static/v1?label=SOM&message=%E2%82%B96%2C237%20Cr%20disbursement%20%C2%B7%20%E2%82%B928.1%20Cr%20risk-adj&color=0f766e&labelColor=1a1610&style=flat-square" alt="SOM" />
+  <img src="https://img.shields.io/static/v1?label=spreads&message=745%20%C2%B7%20580%20%C2%B7%20215%20bps&color=4c8da5&labelColor=1a1610&style=flat-square" alt="Risk-adjusted spreads" />
+  <img src="https://img.shields.io/static/v1?label=tests&message=20%20pytest%20assertions%20%C2%B7%20passing&color=green&labelColor=1a1610&style=flat-square" alt="Tests" />
+</p>
+
 **Author:** Vedant Konde — [github.com/Vedantk910](https://github.com/Vedantk910)
 
 A Bain Capability Network (BCN)-style commercial due-diligence, financial
