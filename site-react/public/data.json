@@ -1,0 +1,651 @@
+{
+  "archetypes": {
+    "Digital_Marketplace": {
+      "color": "#b45309",
+      "label": "C - Digital Marketplace",
+      "model": "Asset-light insurance/credit/wealth aggregator; zero balance-sheet credit loss; marketing-heavy, high op leverage as renewal trails compound.",
+      "short": "C - Marketplace"
+    },
+    "Diversified_NBFC": {
+      "color": "#0f172a",
+      "label": "B - Diversified NBFC",
+      "model": "Balance-sheet + co-lending MSME/consumer lender; spread ~750-950 bps with credit cost / ECL ~160-240 bps of AUM.",
+      "short": "B - NBFC"
+    },
+    "Payments_Led_Ecosystem": {
+      "color": "#0f766e",
+      "label": "A - Payments-Led Ecosystem",
+      "model": "UPI/merchant TPV at compressed net payment spread; profit in merchant credit distribution, SaaS/soundbox and wealth cross-sell.",
+      "short": "A - Payments"
+    }
+  },
+  "charts": {
+    "files": [
+      "margin_bridge_waterfall.png",
+      "tam_sam_som_funnel.png",
+      "competitive_2x2_matrix.png",
+      "unit_economics_comparison.png",
+      "scenario_ebitda_fan.png",
+      "horizon_roadmap.png"
+    ],
+    "path_prefix": "charts/"
+  },
+  "margin_bridge": {
+    "baseline_pct": 38.0,
+    "series_pct": [
+      38.0,
+      44.0,
+      53.0,
+      58.0,
+      54.0
+    ],
+    "steps": [
+      {
+        "label": "saas soundbox subscriptions",
+        "lift_pct": 6.0
+      },
+      {
+        "label": "msme colening origination trail",
+        "lift_pct": 9.0
+      },
+      {
+        "label": "wealth insurance trail commission",
+        "lift_pct": 5.0
+      },
+      {
+        "label": "less incremental credit provisions collection ops",
+        "lift_pct": -4.0
+      }
+    ],
+    "target_blended_margin_pct": 54.0
+  },
+  "meta": {
+    "author": "Vedant Konde",
+    "currency_unit": "INR Cr unless noted; volumes in INR Cr; rates in % and bps",
+    "seed": 42,
+    "source_note": "All figures are transparently documented, realistic Indian BFSI benchmark archetypes calibrated for strategy modeling. They are NOT mapped to any listed company's BSE/NSE filings. See filing_verification_template for the override slots where live audited FY24-FY26 filings can be plugged in later.",
+    "title": "India Digital-Finance Benchmarking Archetypes \u2014 Normalized Inputs (FY24-FY26)"
+  },
+  "msme_credit_funnel": {
+    "avg_ticket_inr_lakhs": 12,
+    "credit_eligible_msme_cr": 0.208,
+    "digital_gst_msme_cr": 0.594,
+    "drivers": {
+      "avg_wc_loan_ticket_inr_lakhs": 12,
+      "digital_channel_penetration_pct": 25,
+      "digital_gst_active_pct": 18,
+      "expected_credit_loss_share_of_contribution_pct": 40,
+      "note": "Bottom-up India MSME digital credit sizing. All pool figures are derived by formula from these drivers - nothing downstream is hardcoded.",
+      "ops_cost_share_of_contribution_pct": 30,
+      "platform_attributable_servicing_bps": 15,
+      "platform_take_rate_bps": 150,
+      "registered_udyam_msme_cr": 3.3,
+      "som_3yr_market_share_pct": 10,
+      "underwriting_pass_pct": 35
+    },
+    "expected_credit_loss_share_pct": 40,
+    "ops_cost_share_pct": 30,
+    "platform_attributable_servicing_bps": 15,
+    "platform_take_rate_bps": 150,
+    "registered_udyam_msme_cr": 3.3,
+    "sam_disbursement_pool_cr": 62370.0,
+    "sam_revenue_pool_cr": 935.55,
+    "serviceable_msme_cr": 0.052,
+    "som_3yr_market_share_pct": 10,
+    "som_disbursement_pool_cr": 6237.0,
+    "som_revenue_pool_cr": 93.555,
+    "som_risk_adjusted_net_contribution_cr": 28.066,
+    "tam_disbursement_pool_cr": 712800.0,
+    "tam_revenue_pool_cr": 10692.0
+  },
+  "pl": {
+    "Digital_Marketplace": {
+      "contribution_margin_pct": [
+        58.025,
+        62.022,
+        67.0
+      ],
+      "contribution_profit_cr": [
+        32.9,
+        52.75,
+        80.4
+      ],
+      "credit_cost_bps_of_revenue": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "credit_cost_pct_of_revenue": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "credit_cost_provisions_cr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ebitda_cr": [
+        -21.1,
+        -13.05,
+        0.8
+      ],
+      "ebitda_margin_pct": [
+        -37.213,
+        -15.344,
+        0.667
+      ],
+      "fy": [
+        "FY24",
+        "FY25",
+        "FY26"
+      ],
+      "marketing_cac_cr": [
+        23.8,
+        32.3,
+        39.6
+      ],
+      "marketing_pct_of_revenue": [
+        41.975,
+        37.978,
+        33.0
+      ],
+      "revenue_components_cr": null,
+      "revenue_cr": [
+        56.7,
+        85.05,
+        120.0
+      ],
+      "spread_or_fee_share_of_revenue_pct": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "tech_employee_cr": [
+        31.5,
+        39.0,
+        46.0
+      ],
+      "tech_employee_pct_of_revenue": [
+        55.556,
+        45.855,
+        38.333
+      ],
+      "yoy_revenue_growth_pct": [
+        50.0,
+        41.093
+      ]
+    },
+    "Diversified_NBFC": {
+      "contribution_margin_pct": [
+        67.014,
+        67.639,
+        65.024
+      ],
+      "contribution_profit_cr": [
+        399.0,
+        537.05,
+        683.4
+      ],
+      "credit_cost_bps_of_revenue": [
+        1998.656,
+        2185.768,
+        2297.812
+      ],
+      "credit_cost_pct_of_revenue": [
+        19.987,
+        21.858,
+        22.978
+      ],
+      "credit_cost_provisions_cr": [
+        119.0,
+        173.55,
+        241.5
+      ],
+      "ebitda_cr": [
+        79.1,
+        146.95,
+        200.1
+      ],
+      "ebitda_margin_pct": [
+        13.285,
+        18.508,
+        19.039
+      ],
+      "fy": [
+        "FY24",
+        "FY25",
+        "FY26"
+      ],
+      "marketing_cac_cr": [
+        77.4,
+        83.4,
+        126.1
+      ],
+      "marketing_pct_of_revenue": [
+        13.0,
+        10.504,
+        11.998
+      ],
+      "revenue_components_cr": null,
+      "revenue_cr": [
+        595.4,
+        794.0,
+        1051.0
+      ],
+      "spread_or_fee_share_of_revenue_pct": [
+        89.083,
+        89.673,
+        89.724
+      ],
+      "tech_employee_cr": [
+        158.8,
+        214.5,
+        260.2
+      ],
+      "tech_employee_pct_of_revenue": [
+        26.671,
+        27.015,
+        24.757
+      ],
+      "yoy_revenue_growth_pct": [
+        33.356,
+        32.368
+      ]
+    },
+    "Payments_Led_Ecosystem": {
+      "contribution_margin_pct": [
+        80.448,
+        82.973,
+        84.769
+      ],
+      "contribution_profit_cr": [
+        233.3,
+        361.1,
+        535.4
+      ],
+      "credit_cost_bps_of_revenue": [
+        248.276,
+        303.309,
+        322.989
+      ],
+      "credit_cost_pct_of_revenue": [
+        2.483,
+        3.033,
+        3.23
+      ],
+      "credit_cost_provisions_cr": [
+        7.2,
+        13.2,
+        20.4
+      ],
+      "ebitda_cr": [
+        78.8,
+        134.5,
+        252.9
+      ],
+      "ebitda_margin_pct": [
+        27.172,
+        30.905,
+        40.041
+      ],
+      "fy": [
+        "FY24",
+        "FY25",
+        "FY26"
+      ],
+      "marketing_cac_cr": [
+        49.5,
+        60.9,
+        75.8
+      ],
+      "marketing_pct_of_revenue": [
+        17.069,
+        13.994,
+        12.001
+      ],
+      "revenue_components_cr": {
+        "merchant_credit_distribution": [
+          62,
+          98,
+          158
+        ],
+        "saas_soundbox": [
+          96,
+          138,
+          196
+        ],
+        "wealth_trail": [
+          48,
+          84,
+          132
+        ]
+      },
+      "revenue_cr": [
+        290.0,
+        435.2,
+        631.6
+      ],
+      "spread_or_fee_share_of_revenue_pct": [
+        28.966,
+        26.471,
+        23.053
+      ],
+      "tech_employee_cr": [
+        106.5,
+        166.6,
+        209.5
+      ],
+      "tech_employee_pct_of_revenue": [
+        36.724,
+        38.281,
+        33.17
+      ],
+      "yoy_revenue_growth_pct": [
+        50.069,
+        45.129
+      ]
+    }
+  },
+  "scenarios": {
+    "base": {
+      "credit_gross_revenue_cr": [
+        90.0,
+        137.75,
+        189.0
+      ],
+      "credit_loss_ops_bps": [
+        50,
+        45,
+        40
+      ],
+      "credit_net_revenue_cr": [
+        60.0,
+        95.0,
+        135.0
+      ],
+      "ebitda_cr": [
+        350.0,
+        475.0,
+        610.0
+      ],
+      "fixed_ops_cr": [
+        220,
+        260,
+        320
+      ],
+      "fy29_ebitda_cr": 610.0,
+      "msme_disbursement_cr": [
+        6000,
+        9500,
+        13500
+      ],
+      "risk_adjusted_credit_margin_pct": [
+        66.667,
+        68.966,
+        71.429
+      ],
+      "saas_payments_revenue_cr": [
+        420,
+        520,
+        640
+      ],
+      "take_rate_bps": [
+        150,
+        145,
+        140
+      ],
+      "total_contribution_cr": [
+        570.0,
+        735.0,
+        930.0
+      ],
+      "wealth_revenue_cr": [
+        90,
+        120,
+        155
+      ],
+      "years": [
+        "FY27E",
+        "FY28E",
+        "FY29E"
+      ]
+    },
+    "bear": {
+      "credit_gross_revenue_cr": [
+        38.5,
+        54.6,
+        69.0
+      ],
+      "credit_loss_ops_bps": [
+        75,
+        65,
+        55
+      ],
+      "credit_net_revenue_cr": [
+        12.25,
+        20.8,
+        31.05
+      ],
+      "ebitda_cr": [
+        172.25,
+        215.8,
+        241.05
+      ],
+      "fixed_ops_cr": [
+        220,
+        260,
+        320
+      ],
+      "fy29_ebitda_cr": 241.05,
+      "msme_disbursement_cr": [
+        3500,
+        5200,
+        6900
+      ],
+      "risk_adjusted_credit_margin_pct": [
+        31.818,
+        38.095,
+        45.0
+      ],
+      "saas_payments_revenue_cr": [
+        320,
+        380,
+        440
+      ],
+      "take_rate_bps": [
+        110,
+        105,
+        100
+      ],
+      "total_contribution_cr": [
+        392.25,
+        475.8,
+        561.05
+      ],
+      "wealth_revenue_cr": [
+        60,
+        75,
+        90
+      ],
+      "years": [
+        "FY27E",
+        "FY28E",
+        "FY29E"
+      ]
+    },
+    "bull": {
+      "credit_gross_revenue_cr": [
+        153.0,
+        236.25,
+        323.0
+      ],
+      "credit_loss_ops_bps": [
+        40,
+        35,
+        35
+      ],
+      "credit_net_revenue_cr": [
+        119.0,
+        189.0,
+        256.5
+      ],
+      "ebitda_cr": [
+        569.0,
+        809.0,
+        1076.5
+      ],
+      "fixed_ops_cr": [
+        220,
+        260,
+        320
+      ],
+      "fy29_ebitda_cr": 1076.5,
+      "msme_disbursement_cr": [
+        8500,
+        13500,
+        19000
+      ],
+      "risk_adjusted_credit_margin_pct": [
+        77.778,
+        80.0,
+        79.412
+      ],
+      "saas_payments_revenue_cr": [
+        540,
+        700,
+        900
+      ],
+      "take_rate_bps": [
+        180,
+        175,
+        170
+      ],
+      "total_contribution_cr": [
+        789.0,
+        1069.0,
+        1396.5
+      ],
+      "wealth_revenue_cr": [
+        130,
+        180,
+        240
+      ],
+      "years": [
+        "FY27E",
+        "FY28E",
+        "FY29E"
+      ]
+    }
+  },
+  "seed": 42,
+  "sensitivity_grid": {
+    "annualized_credit_loss_bps": [
+      90,
+      130,
+      170,
+      210,
+      250
+    ],
+    "net_contribution_cr_grid": [
+      [
+        9.356,
+        -15.593,
+        -40.541,
+        -65.489,
+        -90.437
+      ],
+      [
+        28.066,
+        3.119,
+        -21.829,
+        -46.777,
+        -71.725
+      ],
+      [
+        46.777,
+        21.829,
+        -3.119,
+        -28.066,
+        -53.015
+      ],
+      [
+        65.489,
+        40.541,
+        15.593,
+        -9.356,
+        -34.303
+      ],
+      [
+        84.2,
+        59.252,
+        34.303,
+        9.356,
+        -15.593
+      ]
+    ],
+    "net_take_rate_bps": [
+      120,
+      150,
+      180,
+      210,
+      240
+    ],
+    "platform_attributable_servicing_bps": 15,
+    "pool_basis": "3Y SOM MSME credit disbursement pool (INR Cr)",
+    "pool_cr": 6237.0
+  },
+  "unit_economics": {
+    "Digital_Marketplace": {
+      "annual_contribution_per_customer_inr": 480,
+      "blended_cac_inr": 640,
+      "cac_payback_months": 16.0,
+      "cost_to_income_ratio_pct": 99.333,
+      "credit_cost_bps": 0,
+      "gross_take_rate_bps": 100.0,
+      "ltv_3yr_inr": 1440,
+      "ltv_to_cac": 2.25,
+      "net_take_rate_bps": 67.0,
+      "net_yield_bps": 250,
+      "risk_adjusted_net_spread_bps": 215.0,
+      "servicing_cost_bps": 35
+    },
+    "Diversified_NBFC": {
+      "annual_contribution_per_customer_inr": 9500,
+      "blended_cac_inr": 4500,
+      "cac_payback_months": 5.7,
+      "cost_to_income_ratio_pct": 80.961,
+      "credit_cost_bps": 210,
+      "gross_take_rate_bps": 913.913,
+      "ltv_3yr_inr": 14250,
+      "ltv_to_cac": 3.167,
+      "net_take_rate_bps": 594.261,
+      "net_yield_bps": 820,
+      "risk_adjusted_net_spread_bps": 580.0,
+      "servicing_cost_bps": 30
+    },
+    "Payments_Led_Ecosystem": {
+      "annual_contribution_per_customer_inr": 540,
+      "blended_cac_inr": 180,
+      "cac_payback_months": 4.0,
+      "cost_to_income_ratio_pct": 59.959,
+      "credit_cost_bps": 60,
+      "gross_take_rate_bps": 12.146,
+      "ltv_3yr_inr": 1350,
+      "ltv_to_cac": 7.5,
+      "net_take_rate_bps": 10.296,
+      "net_yield_bps": 850,
+      "risk_adjusted_net_spread_bps": 745.0,
+      "servicing_cost_bps": 45
+    }
+  },
+  "verified_outputs": {
+    "base_fy29_ebitda_cr": 610.0,
+    "bear_fy29_ebitda_cr": 241.05,
+    "bull_fy29_ebitda_cr": 1076.5,
+    "carousel_pages": 8,
+    "deck_pages": 10,
+    "som_net_contribution_cr": 28.066,
+    "target_blended_margin_pct": 54.0
+  }
+}

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite (site-react) - dependencies and build output are not committed
+node_modules/
+site-react/node_modules/
+site-react/dist/
+site-react/.vite/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

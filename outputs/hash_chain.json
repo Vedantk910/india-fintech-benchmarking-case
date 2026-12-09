@@ -1,0 +1,135 @@
+{
+  "author": "Vedant Konde",
+  "files": {
+    "data/filings_inputs.json": {
+      "sha256": "377222e1d0ab56764f5560175f3b2277c28caa3d0fad6643e3fa278129234541",
+      "size": 7556
+    },
+    "deliverables/BCN_Strategy_Case_Deck.md": {
+      "sha256": "3767c6568f5eb5ae0b842ca09aa94799d7710dad7cd98da1f81221fda323a4bb",
+      "size": 2876
+    },
+    "deliverables/BCN_Strategy_Case_Deck.pdf": {
+      "sha256": "6ea0c82b8e454e600dfbd831e5e2c51171d5808fe511bc0309517da8dfbe0dce",
+      "size": 755720
+    },
+    "deliverables/India_FinTech_Benchmarking_And_Market_Sizing.xlsx": {
+      "sha256": "c348969f4d0dae7a7a5c8df4a5c60665ca416c072e5b38033cfd9370fb2827c5",
+      "size": 13408
+    },
+    "deliverables/LinkedIn_Carousel_4x5.pdf": {
+      "sha256": "5e8f08f6b8a1928c435764793d3dd83893922620cf3e8900e03e498eb29e1c17",
+      "size": 587840
+    },
+    "deliverables/PORTFOLIO_CASE_STUDY.md": {
+      "sha256": "78f48d544bb4866f37fede11ce7aa79dc0b3f85d45bebcbb2c9899a9cf92ecc7",
+      "size": 2623
+    },
+    "outputs/benchmark_metrics.json": {
+      "sha256": "ea6ff2dcdc957b01668d3790624af10671003e983f369c6572b8b7751ecd1705",
+      "size": 12693
+    },
+    "outputs/charts/competitive_2x2_matrix.png": {
+      "sha256": "71a70d780fec10e2a28cfdb51c55d579e35615073f6168cc3893f2f6b1a4b72b",
+      "size": 153523
+    },
+    "outputs/charts/horizon_roadmap.png": {
+      "sha256": "cbea8a885e01e73e41bda7ecaac6ba784751df4982c413bfbb3d106d82052745",
+      "size": 151879
+    },
+    "outputs/charts/margin_bridge_waterfall.png": {
+      "sha256": "3e0a5437ef76eae019b2824895881d5948a0d2201aa290383d03bd647d33da47",
+      "size": 143463
+    },
+    "outputs/charts/scenario_ebitda_fan.png": {
+      "sha256": "8e51fdee04180052c73497273dc4ebe109731931ab8c7ed70c23a0e3ca6d4e8e",
+      "size": 131613
+    },
+    "outputs/charts/tam_sam_som_funnel.png": {
+      "sha256": "1a7ad02ae76031a2958e741fdefb07c9f76f0e9908be1b7f17b8e702bd9df396",
+      "size": 122155
+    },
+    "outputs/charts/unit_economics_comparison.png": {
+      "sha256": "64bf8707d53665a8c33d4183c7510a4ca01d709a534921975d1832a480697406",
+      "size": 187691
+    },
+    "outputs/slides/carousel_01.png": {
+      "sha256": "03e5a8c01c2c0081747de858eeeb9f2d30fa6ed56b4e0112852bf3b4fe6c98ea",
+      "size": 46433
+    },
+    "outputs/slides/carousel_02.png": {
+      "sha256": "068d5bdbc64dcdd17a161d48a6e497a2b1907d524c4bcaf0c1c4121a8bd1a658",
+      "size": 40609
+    },
+    "outputs/slides/carousel_03.png": {
+      "sha256": "ef760d3b4668071ceea6073e231231adedddbcd3da9609e1c22bda59859b938d",
+      "size": 102768
+    },
+    "outputs/slides/carousel_04.png": {
+      "sha256": "3a66a0aaaaea0c63e09214e5e32dd3d00e99ea711530a1076725a869f74da988",
+      "size": 106303
+    },
+    "outputs/slides/carousel_05.png": {
+      "sha256": "3d208f12c7d74cebfbccd3e234987073aaca3753ff24293be500c06eae4befca",
+      "size": 89721
+    },
+    "outputs/slides/carousel_06.png": {
+      "sha256": "3c61a2a85651335b45cf0635ed16bc0ac5f19baf6fdcb6bd8901f4837fec66d7",
+      "size": 94307
+    },
+    "outputs/slides/carousel_07.png": {
+      "sha256": "30ae0fcf0d4ee0a7f35403277001e055f948e680fe28889bfc610f78b5a24b9b",
+      "size": 113837
+    },
+    "outputs/slides/carousel_08.png": {
+      "sha256": "d3c603745ea54da17f974ee7e26fae445ea78f14022c0f1873992410e1079305",
+      "size": 113880
+    },
+    "outputs/slides/deck_01.png": {
+      "sha256": "4f081285632adccfef397a1c41803a79e1c2ae84a455f6daea9b98c185d53cf3",
+      "size": 62646
+    },
+    "outputs/slides/deck_02.png": {
+      "sha256": "6f98df8486b66f8ee8606b879f6dcdda89929df90c20fd161762cf39ff0ae744",
+      "size": 56199
+    },
+    "outputs/slides/deck_03.png": {
+      "sha256": "5415be5bac0afc3e900c6077a1b94054b10fe25baef155ce8ebd19ebbfeac947",
+      "size": 45343
+    },
+    "outputs/slides/deck_04.png": {
+      "sha256": "922c3a4726c4928edf3039742391bea10ff313931acce849f617cc0c76207820",
+      "size": 48676
+    },
+    "outputs/slides/deck_05.png": {
+      "sha256": "abc20d10149ef1b5633118b48818727d7c96e6c0b1cdd3dbd8fe2425e3c5c8d0",
+      "size": 86640
+    },
+    "outputs/slides/deck_06.png": {
+      "sha256": "71e8d7b2fa4e3da4d3a1f3152a54ccebc17c9e1d59e6217f318026c252dca99c",
+      "size": 94026
+    },
+    "outputs/slides/deck_07.png": {
+      "sha256": "32ec1b3589c9e5510aed1f8e244b477a81b79e2d5ac597fa6621f64423544d9b",
+      "size": 78708
+    },
+    "outputs/slides/deck_08.png": {
+      "sha256": "84983ae2c08730642b9f4eb92948d60a7198c4f3eebd0fdcf885eda42560d3eb",
+      "size": 89788
+    },
+    "outputs/slides/deck_09.png": {
+      "sha256": "bc9b05751603965b99cbde12e8be5127bd0f3d5d9270ee1a545eeb79daced7df",
+      "size": 85147
+    },
+    "outputs/slides/deck_10.png": {
+      "sha256": "49198fc6f96584cca0530cd6e5d421ff293ed3225308e0caac157f488deb23db",
+      "size": 84290
+    },
+    "site-react/public/data.json": {
+      "sha256": "89ce0b351c6d997f1017961e54c4fd18dfcf9f8d0e9a9e49f2b4cc5dc588c1cb",
+      "size": 14125
+    }
+  },
+  "manifest_sha256": "b2b8b44a558297daa26dd73c3bb63a5061779d2c69682e0b2e2be0afec728fcf",
+  "note": "SHA-256 tamper-evident manifest of all generated artifacts. manifest_sha256 is the SHA-256 of the deterministic JSON of the per-file hashes; any change to any file changes this root. Generated by src/hash_chain.py."
+}

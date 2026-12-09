@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "India Digital-Finance Benchmarking Archetypes — Normalized Inputs (FY24-FY26)",
+    "currency_unit": "INR Cr unless noted; volumes in INR Cr; rates in % and bps",
+    "author": "Vedant Konde",
+    "source_note": "All figures are transparently documented, realistic Indian BFSI benchmark archetypes calibrated for strategy modeling. They are NOT mapped to any listed company's BSE/NSE filings. See filing_verification_template for the override slots where live audited FY24-FY26 filings can be plugged in later.",
+    "seed": 42
+  },
+  "archetypes": {
+    "Payments_Led_Ecosystem": {
+      "label": "Archetype A - Payments-Led Ecosystem",
+      "model": "Massive UPI/merchant TPV at compressed net payment spread (~3-5 bps), scaled via high-margin merchant credit distribution, SaaS/soundbox subscriptions and wealth cross-sell",
+      "fy": ["FY24", "FY25", "FY26"],
+      "tpv_cr": [240000, 360000, 520000],
+      "payment_spread_bps": [3.5, 3.2, 2.8],
+      "revenue_components_cr": {
+        "saas_soundbox": [96, 138, 196],
+        "merchant_credit_distribution": [62, 98, 158],
+        "wealth_trail": [48, 84, 132]
+      },
+      "marketing_cac_cr": [49.5, 60.9, 75.8],
+      "tech_employee_cr": [106.5, 166.6, 209.5],
+      "other_variable_cr": [18, 24, 31],
+      "other_fixed_cr": [30, 36, 42],
+      "merchant_credit_volume_cr": [1200, 2200, 3400],
+      "credit_cost_bps_of_volume": [60, 60, 60],
+      "revenue_denominator_cr": [240000, 360000, 520000]
+    },
+    "Diversified_NBFC": {
+      "label": "Archetype B - Diversified MSME/Consumer NBFC",
+      "model": "Balance-sheet + co-lending MSME/consumer lender; higher net interest + fee spread (~750-950 bps), lower marketing % of revenue, materially higher credit cost / ECL provisioning (~160-240 bps of AUM) and funding-cost sensitivity",
+      "fy": ["FY24", "FY25", "FY26"],
+      "aum_cr": [6800, 8900, 11500],
+      "net_spread_bps": [780, 800, 820],
+      "fee_income_cr": [65, 82, 108],
+      "marketing_cac_cr": [77.4, 83.4, 126.1],
+      "tech_employee_cr": [158.8, 214.5, 260.2],
+      "other_variable_cr": [43.1, 55.6, 63.1],
+      "other_fixed_cr": [118, 120, 160],
+      "credit_cost_bps_of_aum": [175, 195, 210],
+      "revenue_denominator_cr": [6800, 8900, 11500]
+    },
+    "Digital_Marketplace": {
+      "label": "Archetype C - Digital Financial Marketplace",
+      "model": "Asset-light insurance/credit/wealth aggregator; zero balance-sheet credit loss, high customer-acquisition / brand marketing (30-42% of revenue), high operating leverage as renewal/trail commission compounds",
+      "fy": ["FY24", "FY25", "FY26"],
+      "txn_volume_cr": [5400, 8100, 12000],
+      "gross_take_bps": [130, 125, 120],
+      "partner_rebate_bps": [25, 20, 20],
+      "marketing_cac_cr": [23.8, 32.3, 39.6],
+      "tech_employee_cr": [31.5, 39.0, 46.0],
+      "other_variable_cr": [4.5, 6.8, 9.6],
+      "other_fixed_cr": [18, 20, 24],
+      "credit_cost_bps_of_aum": [0, 0, 0],
+      "revenue_denominator_cr": [5400, 8100, 12000]
+    }
+  },
+  "unit_economics_inputs_fy26": {
+    "Payments_Led_Ecosystem": {
+      "blended_cac_inr": 180,
+      "annual_contribution_per_customer_inr": 540,
+      "ltv_3yr_inr": 1350,
+      "cac_payback_months": 4.0,
+      "risk_adjusted_spread_inputs_bps": {"net_yield": 850, "credit_cost": 60, "servicing_cost": 45}
+    },
+    "Diversified_NBFC": {
+      "blended_cac_inr": 4500,
+      "annual_contribution_per_customer_inr": 9500,
+      "ltv_3yr_inr": 14250,
+      "cac_payback_months": 5.7,
+      "risk_adjusted_spread_inputs_bps": {"net_yield": 820, "credit_cost": 210, "servicing_cost": 30}
+    },
+    "Digital_Marketplace": {
+      "blended_cac_inr": 640,
+      "annual_contribution_per_customer_inr": 480,
+      "ltv_3yr_inr": 1440,
+      "cac_payback_months": 16.0,
+      "risk_adjusted_spread_inputs_bps": {"trail_yield": 250, "credit_loss": 0, "servicing_cost": 35}
+    }
+  },
+  "msme_credit_funnel": {
+    "note": "Bottom-up India MSME digital credit sizing. All pool figures are derived by formula from these drivers - nothing downstream is hardcoded.",
+    "registered_udyam_msme_cr": 3.30,
+    "digital_gst_active_pct": 18,
+    "underwriting_pass_pct": 35,
+    "digital_channel_penetration_pct": 25,
+    "avg_wc_loan_ticket_inr_lakhs": 12,
+    "platform_take_rate_bps": 150,
+    "som_3yr_market_share_pct": 10,
+    "expected_credit_loss_share_of_contribution_pct": 40,
+    "ops_cost_share_of_contribution_pct": 30,
+    "platform_attributable_servicing_bps": 15
+  },
+  "scenario_engine": {
+    "note": "FY27E-FY29E for an Indian payments platform scaling MSME co-lending credit + wealth cross-sell. net_credit_margin_bps = take_rate_bps - credit_loss_ops_bps (platform-attributable ECL share + collection ops, bps of disbursement). EBITDA = credit_net + wealth + saas - fixed_ops.",
+    "years": ["FY27E", "FY28E", "FY29E"],
+    "fixed_ops_cr": [220, 260, 320],
+    "scenarios": {
+      "bear": {
+        "msme_disbursement_cr": [3500, 5200, 6900],
+        "take_rate_bps": [110, 105, 100],
+        "credit_loss_ops_bps": [75, 65, 55],
+        "wealth_revenue_cr": [60, 75, 90],
+        "saas_payments_revenue_cr": [320, 380, 440]
+      },
+      "base": {
+        "msme_disbursement_cr": [6000, 9500, 13500],
+        "take_rate_bps": [150, 145, 140],
+        "credit_loss_ops_bps": [50, 45, 40],
+        "wealth_revenue_cr": [90, 120, 155],
+        "saas_payments_revenue_cr": [420, 520, 640]
+      },
+      "bull": {
+        "msme_disbursement_cr": [8500, 13500, 19000],
+        "take_rate_bps": [180, 175, 170],
+        "credit_loss_ops_bps": [40, 35, 35],
+        "wealth_revenue_cr": [130, 180, 240],
+        "saas_payments_revenue_cr": [540, 700, 900]
+      }
+    }
+  },
+  "margin_bridge": {
+    "note": "Contribution margin bridge from payments-only baseline to target blended margin (% of blended platform revenue).",
+    "payments_only_baseline_pct": 38.0,
+    "steps_pct": {
+      "saas_soundbox_subscriptions": 6.0,
+      "msme_colening_origination_trail": 9.0,
+      "wealth_insurance_trail_commission": 5.0,
+      "less_incremental_credit_provisions_collection_ops": -4.0
+    }
+  },
+  "sensitivity_grid": {
+    "note": "Net risk-adjusted contribution over the 3Y SOM MSME credit disbursement pool (INR Cr). Formula: pool x ((take - credit_loss - servicing)/10000).",
+    "net_take_rate_bps": [120, 150, 180, 210, 240],
+    "annualized_credit_loss_bps": [90, 130, 170, 210, 250]
+  },
+  "filing_verification_template": {
+    "note": "Override slots. When live audited FY24-FY26 BSE/NSE filings are available, replace the archetype values with the company's actuals and note the filing reference below. Until then, every archetype figure is a documented benchmark, NOT a filing.",
+    "slots": [
+      {
+        "archetype": "Payments_Led_Ecosystem",
+        "status": "[VERIFY_BSE_FILING]",
+        "company_ref": "",
+        "filing_urls": [],
+        "fields_to_replace": ["tpv_cr", "payment_spread_bps", "revenue_components_cr", "merchant_credit_volume_cr"]
+      },
+      {
+        "archetype": "Diversified_NBFC",
+        "status": "[VERIFY_BSE_FILING]",
+        "company_ref": "",
+        "filing_urls": [],
+        "fields_to_replace": ["aum_cr", "net_spread_bps", "fee_income_cr", "credit_cost_bps_of_aum"]
+      },
+      {
+        "archetype": "Digital_Marketplace",
+        "status": "[VERIFY_BSE_FILING]",
+        "company_ref": "",
+        "filing_urls": [],
+        "fields_to_replace": ["txn_volume_cr", "gross_take_bps", "partner_rebate_bps", "marketing_cac_cr"]
+      }
+    ]
+  }
+}
