@@ -1,5 +1,7 @@
 # India FinTech Benchmarking, CDD & Market-Entry Strategy Case
 
+[![CI](https://github.com/Vedantk910/india-fintech-benchmarking-case/actions/workflows/tests.yml/badge.svg)](https://github.com/Vedantk910/india-fintech-benchmarking-case/actions/workflows/tests.yml)
+
 **Author:** Vedant Konde — [github.com/Vedantk910](https://github.com/Vedantk910)
 
 A Bain Capability Network (BCN)-style commercial due-diligence, financial
@@ -8,11 +10,6 @@ archetypes (FY24–FY26). Every figure in the deck, Excel, charts, dashboard and
 this README is computed by one deterministic pipeline into
 [`outputs/benchmark_metrics.json`](outputs/benchmark_metrics.json) — the single
 source of truth. No number anywhere in the repo is hand-typed.
-
-> **Sole ownership.** This repository is authored and owned solely by Vedant
-> Konde. It carries no machine-generated or tool-attributed content, no
-> co-contributors, and no "generated-with" attribution lines in code,
-> docs, or git history.
 
 ---
 
@@ -29,7 +26,7 @@ source of truth. No number anywhere in the repo is hand-typed.
 | 3-year SOM revenue pool | ₹ 93.6 Cr (150 bps take) | `msme_credit_funnel.som_revenue_pool_cr` |
 | SOM risk-adjusted net contribution | **₹ 28.1 Cr** | `msme_credit_funnel.som_risk_adjusted_net_contribution_cr` |
 | Peak LTV/CAC across archetypes | **7.5x** (Payments) | `unit_economics.*.ltv_to_cac` |
-| Risk-adjusted net spread (FY26) | A ₹745 · B ₹580 · C ₹215 bps | `unit_economics.*.risk_adjusted_net_spread_bps` |
+| Risk-adjusted net spread (FY26) | A 745 · B 580 · C 215 bps | `unit_economics.*.risk_adjusted_net_spread_bps` |
 
 FY26 normalized contribution margin: A **84.8%**, B **65.0%**, C **67.0%**
 (`pl.*.contribution_margin_pct[2]`).

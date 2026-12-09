@@ -131,7 +131,6 @@ def _slides(m):
     spread_a = ua["gross_take_rate_bps"]  # A revenue as bps of payment volume
     spread_b = ub["gross_take_rate_bps"]  # B revenue as bps of AUM
     spread_c = uc["gross_take_rate_bps"]  # C revenue as bps of txn volume
-    spread_c = uc["gross_take_rate_bps"]  # C revenue as bps of txn volume
 
     S = []
 
